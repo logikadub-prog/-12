@@ -1,0 +1,194 @@
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(135deg, #092c22, #145c3b, #092c22);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Головний контейнер */
+.app-container {
+    width: 100%;
+    max-width: 550px;
+    background: #fffdf5;
+    color: #183b2c;
+    padding: 35px;
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+    border: 3px solid #d6ad50;
+    text-align: center;
+}
+
+/* Екрани */
+.screen {
+    width: 100%;
+}
+
+.hide {
+    display: none;
+}
+
+/* Заголовки */
+h2 {
+    font-size: 28px;
+    font-weight: 800;
+    color: #145c3b;
+    margin-bottom: 25px;
+}
+
+/* Стартовий екран */
+#start-screen h2 {
+    font-size: 36px;
+}
+
+#start-screen h2::before {
+    content: "🎄 ";
+}
+
+#start-screen h2::after {
+    content: " 🎅";
+}
+
+/* Верхня панель */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #145c3b;
+    color: white;
+    padding: 15px;
+    border-radius: 12px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+/* Запитання */
+#question-text {
+    font-size: 21px;
+    line-height: 1.5;
+    margin-bottom: 25px;
+    color: #183b2c;
+}
+
+/* Контейнер відповідей */
+#answers-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+/* Кнопки */
+button {
+    font-family: 'Montserrat', sans-serif;
+    padding: 16px 20px;
+    margin: 5px;
+    background: #145c3b;
+    color: white;
+    border: 2px solid #145c3b;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #d6ad50;
+    color: #183b2c;
+    border-color: #d6ad50;
+    transform: translateY(-3px);
+}
+
+/* Кнопки відповідей */
+.answer-btn {
+    width: 100%;
+    min-height: 65px;
+    margin: 0;
+    padding: 12px;
+}
+
+/* Правильна відповідь */
+.correct {
+    background: #2e9b57 !important;
+    border-color: #2e9b57 !important;
+    color: white !important;
+}
+
+/* Неправильна відповідь */
+.wrong {
+    background: #d83b3b !important;
+    border-color: #d83b3b !important;
+    color: white !important;
+}
+
+/* Вимкнені кнопки */
+button:disabled {
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Кнопки старту та повтору */
+#start-btn,
+#restart-btn {
+    background: #c79b36;
+    color: #183b2c;
+    border: none;
+    padding: 17px 35px;
+    font-size: 17px;
+    font-weight: 800;
+    border-radius: 30px;
+    margin-top: 15px;
+}
+
+#start-btn:hover,
+#restart-btn:hover {
+    background: #e6bd60;
+    transform: scale(1.05);
+}
+
+/* Результат */
+.result-text {
+    font-size: 23px;
+    font-weight: 700;
+    color: #145c3b;
+    background: #e9f3e9;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+/* Адаптація для телефонів */
+@media (max-width: 480px) {
+    .app-container {
+        padding: 22px 15px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    #start-screen h2 {
+        font-size: 29px;
+    }
+
+    #question-text {
+        font-size: 18px;
+    }
+
+    #answers-container {
+        grid-template-columns: 1fr;
+    }
+
+    button {
+        font-size: 14px;
+    }
+}
